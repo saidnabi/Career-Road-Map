@@ -1,7 +1,7 @@
 # Career-Road-Map
 
 <details>
-<summary><h2>Important YouTube Channel</h2></summary>
+<summary><h2>Important Career Paths</h2></summary>
 
 | No. | Website | Description | Status |
 |---|---|---|---|
