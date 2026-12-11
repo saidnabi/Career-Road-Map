@@ -6,7 +6,7 @@
 | No. | Website | Description | Status |
 |---|---|---|---|
 | 1 | [The 5 Skills That Will Keep You Relevant in the AI Era](https://www.youtube.com/watch?v=kV-D4_weW3A)| Learning path for future AI Career | Pending |
-<--
+<!--
 | 2 | [DSwithBappy](https://www.youtube.com/@dswithbappy/playlists)| Learning path for AI and LLM development | Pending |
 | 3 | [IBM Technology](https://www.youtube.com/@IBMTechnology/playlists)| Learning path for AI and LLM development | Pending |
 | 4 | [learningcurve](https://www.youtube.com/@learningcurveai)| Learning path for AI and LLM development | Pending |
